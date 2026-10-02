@@ -1,15 +1,4 @@
-┌──────────────────────────────────────────────┐
-│                                              │
-│               Flyphisherman                  │
-│                                              │
-│       Cybersecurity • CTF • Programming      │
-│                                              │
-│  [Notes] [CTFs] [Projects] [Methodology]     │
-│                                              │
-└──────────────────────────────────────────────┘
-
-
-Cybersecurity Notebook
+# Flyphisherman's Cybersecurity Notebook
 
 I'm documenting my journey through cybersecurity,
 CTFs, penetration testing, programming, and security
@@ -20,12 +9,12 @@ Some notes are rough. Some are polished writeups.
 Everything represents something I learned.
 
 
-RECENT NOTES
+## RECENT NOTES
 
 → Reminders
 
 
-CURRENTLY LEARNING
+## CURRENTLY LEARNING
 
 • Web Application Security
 • Bug Bounty
